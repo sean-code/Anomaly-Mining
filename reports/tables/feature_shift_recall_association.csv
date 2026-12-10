@@ -1,0 +1,6 @@
+model,n_attack_family_holdouts,spearman_shift_recall_rho,bootstrap_ci95_lower,bootstrap_ci95_upper,interpretation
+RandomForest,9,-0.09999999999999999,-0.8261244377811094,0.8421052631578948,exploratory_descriptive_only
+XGBoost,9,0.15,-0.6491990846681921,0.8260869565217391,exploratory_descriptive_only
+IsolationForest,9,0.06092717958449424,-0.9607689228305227,0.7930825033059502,exploratory_descriptive_only
+OneClassSVM,9,0.3,-0.5263157894736842,0.894736842105263,exploratory_descriptive_only
+LocalOutlierFactor,9,-0.4526019054848144,-0.9269566614956197,0.37614678899082565,exploratory_descriptive_only

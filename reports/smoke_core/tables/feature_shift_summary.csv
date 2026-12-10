@@ -1,0 +1,2 @@
+heldout_family,reference_records,target_records,feature_count,mean_feature_psi,median_feature_psi,p90_feature_psi,largest_shift_feature,largest_feature_psi,numeric_bins,smoothing
+Analysis,137379,677,42,1.5089202343719954,1.2972620335633844,2.490053959826062,smean,4.532589802017002,10,0.5

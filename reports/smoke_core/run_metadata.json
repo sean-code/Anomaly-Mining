@@ -1,0 +1,98 @@
+{
+  "run_status": "complete",
+  "python_version": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "software_versions": {
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.5.1",
+    "scipy": "1.13.1",
+    "imbalanced-learn": "0.12.3",
+    "xgboost": "3.2.0",
+    "shap": "0.54.1",
+    "psutil": "5.9.0"
+  },
+  "compute_environment": {
+    "platform": "Linux-5.14.0-284.11.1.el9_2.x86_64-x86_64-with-glibc2.34",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "logical_cpu_count": 48,
+    "scheduler_allocation": {
+      "SLURM_CPUS_ON_NODE": "16",
+      "SLURM_JOB_CPUS_PER_NODE": "16",
+      "SLURM_MEM_PER_NODE": "32768",
+      "SLURM_JOB_PARTITION": "compute"
+    },
+    "thread_settings": {},
+    "parallelism": {
+      "configured_n_jobs": null,
+      "effective_n_jobs": 16,
+      "selection": "minimum of detected CPU affinity, scheduler allocation, and logical CPU limits",
+      "detected_limits": {
+        "process_cpu_affinity": 16,
+        "logical_cpu_count": 48,
+        "SLURM_CPUS_ON_NODE": 16,
+        "SLURM_JOB_CPUS_PER_NODE": 16
+      }
+    }
+  },
+  "training_rows": 175341,
+  "test_rows": 82332,
+  "training_csv_sha256": "bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa",
+  "test_csv_sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+  "training_csv_name": "UNSW_NB15_training-set.csv",
+  "test_csv_name": "UNSW_NB15_testing-set.csv",
+  "feature_columns": [
+    "dur",
+    "proto",
+    "service",
+    "state",
+    "spkts",
+    "dpkts",
+    "sbytes",
+    "dbytes",
+    "rate",
+    "sttl",
+    "dttl",
+    "sload",
+    "dload",
+    "sloss",
+    "dloss",
+    "sinpkt",
+    "dinpkt",
+    "sjit",
+    "djit",
+    "swin",
+    "stcpb",
+    "dtcpb",
+    "dwin",
+    "tcprtt",
+    "synack",
+    "ackdat",
+    "smean",
+    "dmean",
+    "trans_depth",
+    "response_body_len",
+    "ct_srv_src",
+    "ct_state_ttl",
+    "ct_dst_ltm",
+    "ct_src_dport_ltm",
+    "ct_dst_sport_ltm",
+    "ct_dst_src_ltm",
+    "is_ftp_login",
+    "ct_ftp_cmd",
+    "ct_flw_http_mthd",
+    "ct_src_ltm",
+    "ct_srv_dst",
+    "is_sm_ips_ports"
+  ],
+  "excluded_columns_present": [
+    "id",
+    "attack_cat",
+    "label"
+  ],
+  "eligible_holdout_families": [
+    "Analysis"
+  ],
+  "seed": 586,
+  "feature_shift_analysis": "training-defined-bin PSI; exploratory only"
+}

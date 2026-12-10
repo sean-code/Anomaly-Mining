@@ -1,0 +1,89 @@
+{
+  "train_csv": "UNSW_NB15_training-set.csv",
+  "test_csv": "UNSW_NB15_testing-set.csv",
+  "output_dir": "reports/smoke_core",
+  "target_column": "label",
+  "family_column": "attack_cat",
+  "drop_columns": [
+    "id",
+    "srcip",
+    "dstip"
+  ],
+  "validation_size": 0.2,
+  "target_validation_fpr": 0.01,
+  "min_holdout_test_examples": null,
+  "low_support_warning_below": 100,
+  "seed": 586,
+  "n_jobs": null,
+  "only_holdouts": null,
+  "max_holdout_families": 1,
+  "closed_set_folds": 5,
+  "reference_sfe_folds": 5,
+  "reference_sfe_models": [
+    "DecisionTree",
+    "RandomForest",
+    "ExtraTrees",
+    "XGBoost"
+  ],
+  "reference_sfe_clusters": 10,
+  "reference_cluster_fit_cap": 20000,
+  "reference_pca_components": 10,
+  "reference_kmeans_n_init": 10,
+  "reference_kmeans_max_iter": 100,
+  "reference_gmm_covariance_type": "diag",
+  "reference_gmm_n_init": 1,
+  "reference_gmm_max_iter": 100,
+  "reference_gmm_reg_covar": 1e-06,
+  "run_closed_set_benchmark": true,
+  "run_imbalance_ablation": true,
+  "imbalance_models": [
+    "RandomForest",
+    "XGBoost"
+  ],
+  "imbalance_strategies_by_feature_mode": {
+    "mixed_no_ports": [
+      "none",
+      "class_weight",
+      "random_over",
+      "smotenc"
+    ],
+    "numeric_continuous_no_ports": [
+      "none",
+      "class_weight",
+      "random_over",
+      "smote",
+      "borderline_smote",
+      "adasyn"
+    ]
+  },
+  "imbalance_categorical_numeric_columns": [
+    "sport",
+    "dsport",
+    "is_ftp_login",
+    "is_sm_ips_ports"
+  ],
+  "random_forest_trees": 300,
+  "decision_tree_min_samples_leaf": 2,
+  "logistic_regression_max_iter": 1000,
+  "xgboost_trees": 300,
+  "xgboost_max_depth": 6,
+  "xgboost_learning_rate": 0.1,
+  "xgboost_subsample": 0.8,
+  "xgboost_colsample_bytree": 0.8,
+  "isolation_forest_trees": 300,
+  "anomaly_training_cap": 5000,
+  "one_class_svm_nu": 0.01,
+  "one_class_svm_cache_mb": 512,
+  "one_class_svm_max_iter": 2000,
+  "lof_neighbors": 35,
+  "pca_variance": 0.95,
+  "run_pca": false,
+  "max_pca_dense_gb": 4.0,
+  "run_shap_ablation": false,
+  "shap_sample_rows": 500,
+  "shap_top_k_features": 20,
+  "shap_drop_bottom_k_features": 10,
+  "bootstrap_replicates": 10000,
+  "shift_numeric_bins": 10,
+  "shift_smoothing": 0.5
+}

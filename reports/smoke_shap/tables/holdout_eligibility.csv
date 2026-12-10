@@ -1,0 +1,10 @@
+attack_family,train_attack_records,test_attack_records,eligible,reason,low_test_support_warning
+Analysis,2000,677,True,eligible,False
+Backdoor,1746,583,True,eligible,False
+DoS,12264,4089,True,eligible,False
+Exploits,33393,11132,True,eligible,False
+Fuzzers,18184,6062,True,eligible,False
+Generic,40000,18871,True,eligible,False
+Reconnaissance,10491,3496,True,eligible,False
+Shellcode,1133,378,True,eligible,False
+Worms,130,44,True,eligible,True

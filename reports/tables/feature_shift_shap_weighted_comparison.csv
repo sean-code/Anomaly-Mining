@@ -1,0 +1,2 @@
+n_attack_family_holdouts,abs_spearman_rho_difference_weighted_minus_unweighted,paired_bootstrap_ci95_lower,paired_bootstrap_ci95_upper,interpretation
+9,-0.01666666666666665,-0.25862068965517243,0.2608695652173913,exploratory_descriptive_only; positive favors weighted PSI

@@ -1,0 +1,5 @@
+metric,model_a,model_b,n_paired_families,mean_difference_a_minus_b,median_difference_a_minus_b,exact_p_value,holm_adjusted_p_value
+heldout_attack_recall,RandomForest,IsolationForest,9,0.6443303374136562,0.7438914840100611,0.0078125,0.015625
+heldout_attack_recall,IsolationForest,OneClassSVM,9,-0.033611152824769855,-0.0236336779911373,0.00390625,0.015625
+heldout_attack_recall,IsolationForest,LocalOutlierFactor,9,0.05182558053534079,0.0,0.40625,0.40625
+heldout_attack_recall,RandomForest,XGBoost,9,-0.11289864302440063,-0.06818181818181823,0.00390625,0.015625

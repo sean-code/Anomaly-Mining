@@ -1,0 +1,13 @@
+task,model,imbalance_strategy,feature_mode,class,support,recall
+binary,DecisionTree,random_over_sfe_pca,sfe_pca_10,Normal,37000,0.7254864864864865
+binary,DecisionTree,random_over_sfe_pca,sfe_pca_10,Attack,45332,0.9146519015265154
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Analysis,677,0.07828655834564253
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Backdoor,583,0.3276157804459691
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,DoS,4089,0.12619222303741745
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Exploits,11132,0.5166187567373338
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Fuzzers,6062,0.4633784229627186
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Generic,18871,0.8975676964654761
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Normal,37000,0.6755945945945946
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Reconnaissance,3496,0.6358695652173914
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Shellcode,378,0.30158730158730157
+multiclass,DecisionTree,random_over_sfe_pca,sfe_pca_10,Worms,44,0.09090909090909091
